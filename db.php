@@ -1,0 +1,12 @@
+<?php
+$servername = "localhost";
+$username = "admin";        // Ubuntu ke liye naya user
+$password = "password123";  // Jo humne SQL me set kiya
+$dbname = "php_crud";
+
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+?>
